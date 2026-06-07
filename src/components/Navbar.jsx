@@ -1,5 +1,5 @@
 import { BookOpen } from "lucide-react";
-import "./Style/Style.css";
+import "./Style/style.css";
 
 export default function Navbar() {
   return (
